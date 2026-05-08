@@ -1,0 +1,241 @@
+:root {
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --text: #0b2a3c;
+  --primary: #4facfe;
+  --secondary: #00f2fe;
+}
+
+body.dark-mode {
+  --bg: #0b1c2c;
+  --card: #132b3f;
+  --text: #e6f2ff;
+  --primary: #4facfe;
+  --secondary: #00f2fe;
+}
+
+/* =====================
+   GENERAL STYLE
+===================== */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* =====================
+   NAVBAR
+===================== */
+
+.navbar {
+  padding: 12px 0;
+  background: var(--card);
+}
+
+.navbar a {
+  text-decoration: none;
+  transition: 0.3s;
+  color: var(--text);
+}
+
+.navbar a:hover {
+  color: var(--primary) !important;
+}
+
+/* =====================
+   HERO
+===================== */
+
+.hero {
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+/* =====================
+   PRODUCTS
+===================== */
+
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+  background: var(--card);
+  color: var(--text);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-body {
+  text-align: center;
+}
+
+/* =====================
+   BUTTONS
+===================== */
+
+.btn-primary {
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  border: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* =====================
+   ABOUT
+===================== */
+
+.about-section {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.about-hero {
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  color: white;
+  padding: 60px 20px;
+  border-radius: 15px;
+}
+
+.about-logo {
+  width: 150px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 20px;
+}
+
+.about-card {
+  background: var(--card);
+  border: 1px solid var(--primary);
+  border-radius: 15px;
+  color: var(--text);
+  transition: 0.3s;
+}
+
+.about-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(79, 195, 247, 0.25);
+}
+
+.about-extra {
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  color: white;
+  border-radius: 15px;
+}
+
+/* =====================
+   CONTACT
+===================== */
+
+.contact-body {
+  background: var(--bg);
+}
+
+.contact-info {
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  color: white;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+.info-box {
+  background: rgba(255,255,255,0.15);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.contact-form {
+  background: var(--card);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+/* =====================
+   CART
+===================== */
+
+body {
+  background: var(--bg);
+}
+
+#cartItems .card {
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  color: white;
+  border: none;
+}
+
+#cartItems button {
+  margin: 5px;
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--text);
+  border: none;
+  font-weight: bold;
+}
+
+#totalPrice {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  padding: 12px;
+  border-radius: 10px;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .card img {
+    height: 180px;
+  }
+}
+.card-img-top{
+  height: 250px;
+  object-fit: cover;
+}
+  

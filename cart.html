@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart - Zarin Mehr Shop</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container">
+
+    <a class="navbar-brand" href="index.html">Zarin Mehr</a>
+
+    <div>
+      <a href="about.html" class="text-white me-3">About</a>
+      <a href="index.html" class="text-white me-3">Home</a>
+      <a href="contact.html" class="text-white me-3">Contact</a>
+      <a href="cart.html" class="text-white">
+        Cart 🛒 <span id="cart-count">0</span>
+      </a>
+      <button onclick="toggleDarkMode()" class="btn btn-dark">
+        🌙 Dark Mode
+    </button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ================= CART SECTION ================= -->
+<div class="container mt-5">
+
+  <h2 class="text-center mb-4">Your Shopping Cart 🛒</h2>
+
+  <!-- Cart Items -->
+  <div id="cart" class="mb-4"></div>
+
+  <!-- Total Price -->
+  <div class="text-end mb-4">
+    <h4 id="total">Total: $0</h4>
+  </div>
+
+  <!-- Checkout Form -->
+  <div class="card p-4 shadow-sm">
+
+    <h4 class="mb-3">Checkout</h4>
+
+    <form id="checkoutForm">
+
+      <div class="mb-3">
+        <label class="form-label">Full Name</label>
+        <input type="text" class="form-control" id="name" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" id="email" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Address</label>
+        <textarea class="form-control" id="address" rows="3" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-dark w-100">
+        Place Order
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+
+<!-- ================= SCRIPT ================= -->
+<script src="script.js"></script>
+
+<!-- ================= BootStrap.js ================= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
